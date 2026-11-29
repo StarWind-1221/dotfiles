@@ -24,6 +24,7 @@ cp -r ./vim/.vim ~/
 cp ./vim/.vimrc ~/
 
 # 安装 vim-plug 插件管理器
+# set ip first and then install
 proxy on
 curl -fLo ~/.vim/autoload/plug.vim --create-dirs \
     https://raw.githubusercontent.com/junegunn/vim-plug/master/plug.vim
