@@ -97,6 +97,5 @@ Plug 'preservim/nerdtree'
 Plug 'vim-airline/vim-airline'
 Plug 'godlygeek/tabular'
 Plug 'preservim/vim-markdown'
-Plug 'ycm-core/YouCompleteMe'
 
 call plug#end()

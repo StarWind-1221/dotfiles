@@ -1,7 +1,7 @@
 #!/bin/bash
 # 用法: source proxy.sh [on|off|test]
 
-PROXY_URL="http://192.168.17.1:7897"
+PROXY_URL="http://127.0.0.1:7897"
 
 set_proxy() {
     # 环境变量
@@ -12,6 +12,7 @@ set_proxy() {
     export HTTPS_PROXY="$PROXY_URL"
     export ALL_PROXY="$PROXY_URL"
     export no_proxy="localhost,127.0.0.1,localaddress,.localdomain.com"
+    export NO_PROXY="localhost,127.0.0.1,localaddress,.localdomain.com"
 
     # curl 配置
     echo "proxy = \"$PROXY_URL\"" > ~/.curlrc
@@ -25,7 +26,7 @@ set_proxy() {
 
 unset_proxy() {
     # 清理环境变量
-    unset http_proxy https_proxy all_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY no_proxy
+    unset http_proxy https_proxy all_proxy HTTP_PROXY HTTPS_PROXY ALL_PROXY no_proxy NO_PROXY
 
     # 清理 curl 配置
     rm -f ~/.curlrc
